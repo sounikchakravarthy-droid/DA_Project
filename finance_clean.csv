@@ -1,0 +1,157 @@
+Date,Department,Cost_Center,Region,Budgeted_Expense,Actual_Expense,Budgeted_Revenue,Actual_Revenue,Revenue_Variance,Expense_Variance,Profit,Profit_Margin,Month
+01-01-2026,Sales & Marketing,CC-101 (Direct Sales),Asia-Pacific,30097.59,30097.59,198937.86,208398.81,9460.95,0,178301.22,85.55769584,jan
+01-01-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,24497.98,24497.98,2398.42,2724.22,325.8,0,-21773.76,-799.2658449,jan
+01-01-2026,Sales & Marketing,CC-103 (Events & PR),North America,19492.14,19492.14,0,0,0,0,-19492.14,0,jan
+01-01-2026,Engineering & IT,CC-201 (Core Software),Asia-Pacific,10566.49,10566.49,0,0,0,0,-10566.49,0,jan
+01-01-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Asia-Pacific,65738.88,65738.88,0,0,0,0,-65738.88,0,jan
+01-01-2026,Engineering & IT,CC-203 (IT Support),Latin America,13045.56,13045.56,0,0,0,0,-13045.56,0,jan
+01-01-2026,Operations,CC-301 (Supply Chain),North America,40105.45,40105.45,21007.51,19875.32,-1132.19,0,-20230.13,-101.7851788,jan
+01-01-2026,Operations,CC-302 (Customer Support),North America,19657.24,19657.24,0,0,0,0,-19657.24,0,jan
+01-01-2026,Operations,CC-303 (Facilities),Asia-Pacific,14741.72,14741.72,0,0,0,0,-14741.72,0,jan
+01-01-2026,Human Resources,CC-401 (Talent Acquisition),Europe,17262.08,17262.08,0,0,0,0,-17262.08,0,jan
+01-01-2026,Human Resources,CC-402 (Employee Engagement),Asia-Pacific,13319.98,13319.98,0,0,0,0,-13319.98,0,jan
+01-01-2026,Finance & Legal,CC-501 (Accounting),Asia-Pacific,19358.37,19358.37,0,0,0,0,-19358.37,0,jan
+01-01-2026,Finance & Legal,CC-502 (Legal & Compliance),Asia-Pacific,19591,19591,0,0,0,0,-19591,0,jan
+01-02-2026,Sales & Marketing,CC-101 (Direct Sales),Asia-Pacific,22562.74,22562.74,202260.92,225879.16,23618.24,0,203316.42,90.01114578,feb
+01-02-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,28811.12,28811.12,1528.52,1521.26,-7.26,0,-27289.86,-1793.898479,feb
+01-02-2026,Sales & Marketing,CC-103 (Events & PR),North America,12342.85,12342.85,0,0,0,0,-12342.85,0,feb
+01-02-2026,Engineering & IT,CC-201 (Core Software),Latin America,10971.18,10971.18,0,0,0,0,-10971.18,0,feb
+01-02-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Latin America,45965.04,45965.04,0,0,0,0,-45965.04,0,feb
+01-02-2026,Engineering & IT,CC-203 (IT Support),Latin America,15311.14,15311.14,0,0,0,0,-15311.14,0,feb
+01-02-2026,Operations,CC-301 (Supply Chain),Asia-Pacific,48410.54,48410.54,14290.19,15802,1511.81,0,-32608.54,-206.3570434,feb
+01-02-2026,Operations,CC-302 (Customer Support),Europe,25135.72,25135.72,0,0,0,0,-25135.72,0,feb
+01-02-2026,Operations,CC-303 (Facilities),North America,19789.86,19789.86,0,0,0,0,-19789.86,0,feb
+01-02-2026,Human Resources,CC-401 (Talent Acquisition),Europe,11817.88,11817.88,0,0,0,0,-11817.88,0,feb
+01-02-2026,Human Resources,CC-402 (Employee Engagement),Latin America,11140.8,11140.8,0,0,0,0,-11140.8,0,feb
+01-02-2026,Finance & Legal,CC-501 (Accounting),Latin America,16515.63,16515.63,0,0,0,0,-16515.63,0,feb
+01-02-2026,Finance & Legal,CC-502 (Legal & Compliance),Europe,23402.36,23402.36,0,0,0,0,-23402.36,0,feb
+01-03-2026,Sales & Marketing,CC-101 (Direct Sales),Europe,28374.53,28374.53,152379.71,169861.47,17481.76,0,141486.94,83.29548779,mar
+01-03-2026,Sales & Marketing,CC-102 (Digital Marketing),Europe,22956.95,22956.95,15543.47,14231.23,-1312.24,0,-8725.72,-61.31388503,mar
+01-03-2026,Sales & Marketing,CC-103 (Events & PR),Latin America,10586.97,10586.97,0,0,0,0,-10586.97,0,mar
+01-03-2026,Engineering & IT,CC-201 (Core Software),Latin America,21633,21633,0,0,0,0,-21633,0,mar
+01-03-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),North America,65094.19,65094.19,0,0,0,0,-65094.19,0,mar
+01-03-2026,Engineering & IT,CC-203 (IT Support),North America,16145.84,16145.84,0,0,0,0,-16145.84,0,mar
+01-03-2026,Operations,CC-301 (Supply Chain),Latin America,58687.76,58687.76,23589.26,20545.64,-3043.62,0,-38142.12,-185.645811,mar
+01-03-2026,Operations,CC-302 (Customer Support),Europe,15397.97,15397.97,0,0,0,0,-15397.97,0,mar
+01-03-2026,Operations,CC-303 (Facilities),Europe,21991.3,21991.3,0,0,0,0,-21991.3,0,mar
+01-03-2026,Human Resources,CC-401 (Talent Acquisition),North America,24473.6,24473.6,0,0,0,0,-24473.6,0,mar
+01-03-2026,Human Resources,CC-402 (Employee Engagement),Latin America,12383.61,12383.61,0,0,0,0,-12383.61,0,mar
+01-03-2026,Finance & Legal,CC-501 (Accounting),North America,22482.36,22482.36,0,0,0,0,-22482.36,0,mar
+01-03-2026,Finance & Legal,CC-502 (Legal & Compliance),North America,22642.73,22642.73,0,0,0,0,-22642.73,0,mar
+01-04-2026,Sales & Marketing,CC-101 (Direct Sales),Asia-Pacific,34500.22,34500.22,136990.59,121319.44,-15671.15,0,86819.22,71.5624965,apr
+01-04-2026,Sales & Marketing,CC-102 (Digital Marketing),Asia-Pacific,21685.78,21685.78,9959.52,10137.08,177.56,0,-11548.7,-113.9253118,apr
+01-04-2026,Sales & Marketing,CC-103 (Events & PR),Asia-Pacific,24635.99,24635.99,0,0,0,0,-24635.99,0,apr
+01-04-2026,Engineering & IT,CC-201 (Core Software),Europe,16855.31,16855.31,0,0,0,0,-16855.31,0,apr
+01-04-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Latin America,44870.23,44870.23,0,0,0,0,-44870.23,0,apr
+01-04-2026,Engineering & IT,CC-203 (IT Support),Latin America,14967.48,14967.48,0,0,0,0,-14967.48,0,apr
+01-04-2026,Operations,CC-301 (Supply Chain),Latin America,60397.68,60397.68,27295.27,31050.61,3755.34,0,-29347.07,-94.51366656,apr
+01-04-2026,Operations,CC-302 (Customer Support),Latin America,23010.09,23010.09,0,0,0,0,-23010.09,0,apr
+01-04-2026,Operations,CC-303 (Facilities),Asia-Pacific,24401.13,24401.13,0,0,0,0,-24401.13,0,apr
+01-04-2026,Human Resources,CC-401 (Talent Acquisition),Europe,23069.06,23069.06,0,0,0,0,-23069.06,0,apr
+01-04-2026,Human Resources,CC-402 (Employee Engagement),Europe,15409.61,15409.61,0,0,0,0,-15409.61,0,apr
+01-04-2026,Finance & Legal,CC-501 (Accounting),Asia-Pacific,14000.09,14000.09,0,0,0,0,-14000.09,0,apr
+01-04-2026,Finance & Legal,CC-502 (Legal & Compliance),Europe,23234.55,23234.55,0,0,0,0,-23234.55,0,apr
+01-05-2026,Sales & Marketing,CC-101 (Direct Sales),Asia-Pacific,20678.15,20678.15,144821.92,133713.44,-11108.48,0,113035.29,84.53547377,may
+01-05-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,23571.55,23571.55,5190.83,4965.84,-224.99,0,-18605.71,-374.6739726,may
+01-05-2026,Sales & Marketing,CC-103 (Events & PR),Asia-Pacific,18226.41,18226.41,0,0,0,0,-18226.41,0,may
+01-05-2026,Engineering & IT,CC-201 (Core Software),Latin America,15840.81,15840.81,0,0,0,0,-15840.81,0,may
+01-05-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Latin America,70402.8,70402.8,0,0,0,0,-70402.8,0,may
+01-05-2026,Engineering & IT,CC-203 (IT Support),North America,17895.2,17895.2,0,0,0,0,-17895.2,0,may
+01-05-2026,Operations,CC-301 (Supply Chain),Asia-Pacific,39508.85,39508.85,11006.18,11181,174.82,0,-28327.85,-253.3570343,may
+01-05-2026,Operations,CC-302 (Customer Support),North America,11041.49,11041.49,0,0,0,0,-11041.49,0,may
+01-05-2026,Operations,CC-303 (Facilities),Asia-Pacific,24214.59,24214.59,0,0,0,0,-24214.59,0,may
+01-05-2026,Human Resources,CC-401 (Talent Acquisition),Asia-Pacific,12477.76,12477.76,0,0,0,0,-12477.76,0,may
+01-05-2026,Human Resources,CC-402 (Employee Engagement),North America,25404.38,25404.38,0,0,0,0,-25404.38,0,may
+01-05-2026,Finance & Legal,CC-501 (Accounting),North America,20584.08,20584.08,0,0,0,0,-20584.08,0,may
+01-05-2026,Finance & Legal,CC-502 (Legal & Compliance),Asia-Pacific,13903.68,13903.68,0,0,0,0,-13903.68,0,may
+01-06-2026,Sales & Marketing,CC-101 (Direct Sales),Europe,29194.58,29194.58,155876.7,160055.08,4178.38,0,130860.5,81.75966673,jun
+01-06-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,22257.24,22257.24,12529.54,11421.32,-1108.22,0,-10835.92,-94.87449787,jun
+01-06-2026,Sales & Marketing,CC-103 (Events & PR),North America,10611.63,10611.63,0,0,0,0,-10611.63,0,jun
+01-06-2026,Engineering & IT,CC-201 (Core Software),Latin America,20163.47,20163.47,0,0,0,0,-20163.47,0,jun
+01-06-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Europe,52923.26,52923.26,0,0,0,0,-52923.26,0,jun
+01-06-2026,Engineering & IT,CC-203 (IT Support),Europe,19677.59,19677.59,0,0,0,0,-19677.59,0,jun
+01-06-2026,Operations,CC-301 (Supply Chain),Europe,50728.13,50728.13,17734.71,15879.34,-1855.37,0,-34848.79,-219.4599398,jun
+01-06-2026,Operations,CC-302 (Customer Support),North America,15116,15116,0,0,0,0,-15116,0,jun
+01-06-2026,Operations,CC-303 (Facilities),Europe,23870.4,23870.4,0,0,0,0,-23870.4,0,jun
+01-06-2026,Human Resources,CC-401 (Talent Acquisition),North America,13869.12,13869.12,0,0,0,0,-13869.12,0,jun
+01-06-2026,Human Resources,CC-402 (Employee Engagement),Europe,22258.33,22258.33,0,0,0,0,-22258.33,0,jun
+01-06-2026,Finance & Legal,CC-501 (Accounting),Latin America,17944.76,17944.76,0,0,0,0,-17944.76,0,jun
+01-06-2026,Finance & Legal,CC-502 (Legal & Compliance),Latin America,11396.54,11396.54,0,0,0,0,-11396.54,0,jun
+01-07-2026,Sales & Marketing,CC-101 (Direct Sales),Asia-Pacific,41447.69,41447.69,152072.87,146786.69,-5286.18,0,105339,71.7633186,jul
+01-07-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,37195.17,37195.17,13120.24,14528.81,1408.57,0,-22666.36,-156.0097489,jul
+01-07-2026,Sales & Marketing,CC-103 (Events & PR),Asia-Pacific,19139.71,19139.71,0,0,0,0,-19139.71,0,jul
+01-07-2026,Engineering & IT,CC-201 (Core Software),Latin America,12113.82,12113.82,0,0,0,0,-12113.82,0,jul
+01-07-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),North America,54819.39,54819.39,0,0,0,0,-54819.39,0,jul
+01-07-2026,Engineering & IT,CC-203 (IT Support),Latin America,11234.02,11234.02,0,0,0,0,-11234.02,0,jul
+01-07-2026,Operations,CC-301 (Supply Chain),Asia-Pacific,29398.05,29398.05,12885.76,13895.04,1009.28,0,-15503.01,-111.5722589,jul
+01-07-2026,Operations,CC-302 (Customer Support),Asia-Pacific,19284.93,19284.93,0,0,0,0,-19284.93,0,jul
+01-07-2026,Operations,CC-303 (Facilities),Europe,20165.62,20165.62,0,0,0,0,-20165.62,0,jul
+01-07-2026,Human Resources,CC-401 (Talent Acquisition),North America,14508.97,14508.97,0,0,0,0,-14508.97,0,jul
+01-07-2026,Human Resources,CC-402 (Employee Engagement),Latin America,19250.88,19250.88,0,0,0,0,-19250.88,0,jul
+01-07-2026,Finance & Legal,CC-501 (Accounting),Europe,19367.59,19367.59,0,0,0,0,-19367.59,0,jul
+01-07-2026,Finance & Legal,CC-502 (Legal & Compliance),Latin America,11119.99,11119.99,0,0,0,0,-11119.99,0,jul
+01-08-2026,Sales & Marketing,CC-101 (Direct Sales),Latin America,25476.94,25476.94,104546.85,102426.88,-2119.97,0,76949.94,75.12670502,aug
+01-08-2026,Sales & Marketing,CC-102 (Digital Marketing),Europe,40469.47,40469.47,9057.14,9200.88,143.74,0,-31268.59,-339.8434715,aug
+01-08-2026,Sales & Marketing,CC-103 (Events & PR),Europe,17845.84,17845.84,0,0,0,0,-17845.84,0,aug
+01-08-2026,Engineering & IT,CC-201 (Core Software),Europe,12368.82,12368.82,0,0,0,0,-12368.82,0,aug
+01-08-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Europe,42885.97,42885.97,0,0,0,0,-42885.97,0,aug
+01-08-2026,Engineering & IT,CC-203 (IT Support),Europe,18829.83,18829.83,0,0,0,0,-18829.83,0,aug
+01-08-2026,Operations,CC-301 (Supply Chain),Latin America,55693.03,55693.03,27819.43,27044.72,-774.71,0,-28648.31,-105.9294014,aug
+01-08-2026,Operations,CC-302 (Customer Support),Europe,9788.8,9788.8,0,0,0,0,-9788.8,0,aug
+01-08-2026,Operations,CC-303 (Facilities),North America,15711.64,15711.64,0,0,0,0,-15711.64,0,aug
+01-08-2026,Human Resources,CC-401 (Talent Acquisition),Asia-Pacific,23395.4,23395.4,0,0,0,0,-23395.4,0,aug
+01-08-2026,Human Resources,CC-402 (Employee Engagement),Europe,13792.47,13792.47,0,0,0,0,-13792.47,0,aug
+01-08-2026,Finance & Legal,CC-501 (Accounting),Europe,21781.21,21781.21,0,0,0,0,-21781.21,0,aug
+01-08-2026,Finance & Legal,CC-502 (Legal & Compliance),Latin America,11999.29,11999.29,0,0,0,0,-11999.29,0,aug
+01-09-2026,Sales & Marketing,CC-101 (Direct Sales),Europe,41233.68,41233.68,155347.4,137027.01,-18320.39,0,95793.33,69.90835602,sep
+01-09-2026,Sales & Marketing,CC-102 (Digital Marketing),Europe,33606.42,33606.42,14108.27,14405.23,296.96,0,-19201.19,-133.2931859,sep
+01-09-2026,Sales & Marketing,CC-103 (Events & PR),Europe,22002.57,22002.57,0,0,0,0,-22002.57,0,sep
+01-09-2026,Engineering & IT,CC-201 (Core Software),Latin America,19432.47,19432.47,0,0,0,0,-19432.47,0,sep
+01-09-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Europe,45203.08,45203.08,0,0,0,0,-45203.08,0,sep
+01-09-2026,Engineering & IT,CC-203 (IT Support),Asia-Pacific,21033.4,21033.4,0,0,0,0,-21033.4,0,sep
+01-09-2026,Operations,CC-301 (Supply Chain),Latin America,53211.56,53211.56,26851.57,27267.78,416.21,0,-25943.78,-95.14445254,sep
+01-09-2026,Operations,CC-302 (Customer Support),Asia-Pacific,20875.71,20875.71,0,0,0,0,-20875.71,0,sep
+01-09-2026,Operations,CC-303 (Facilities),Latin America,19503.03,19503.03,0,0,0,0,-19503.03,0,sep
+01-09-2026,Human Resources,CC-401 (Talent Acquisition),Europe,22182.58,22182.58,0,0,0,0,-22182.58,0,sep
+01-09-2026,Human Resources,CC-402 (Employee Engagement),Asia-Pacific,14852.06,14852.06,0,0,0,0,-14852.06,0,sep
+01-09-2026,Finance & Legal,CC-501 (Accounting),Latin America,17740.49,17740.49,0,0,0,0,-17740.49,0,sep
+01-09-2026,Finance & Legal,CC-502 (Legal & Compliance),North America,16134.77,16134.77,0,0,0,0,-16134.77,0,sep
+01-10-2026,Sales & Marketing,CC-101 (Direct Sales),Europe,25987.32,25987.32,144365.83,124490.25,-19875.58,0,98502.93,79.12501581,oct
+01-10-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,38808.5,38808.5,5168.91,5284.38,115.47,0,-33524.12,-634.4002513,oct
+01-10-2026,Sales & Marketing,CC-103 (Events & PR),North America,20616.77,20616.77,0,0,0,0,-20616.77,0,oct
+01-10-2026,Engineering & IT,CC-201 (Core Software),Latin America,18505.77,18505.77,0,0,0,0,-18505.77,0,oct
+01-10-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),North America,35214.99,35214.99,0,0,0,0,-35214.99,0,oct
+01-10-2026,Engineering & IT,CC-203 (IT Support),Europe,17325.36,17325.36,0,0,0,0,-17325.36,0,oct
+01-10-2026,Operations,CC-301 (Supply Chain),Asia-Pacific,49540.48,49540.48,28238.92,27012.66,-1226.26,0,-22527.82,-83.39726632,oct
+01-10-2026,Operations,CC-302 (Customer Support),North America,20978.29,20978.29,0,0,0,0,-20978.29,0,oct
+01-10-2026,Operations,CC-303 (Facilities),Latin America,15866.44,15866.44,0,0,0,0,-15866.44,0,oct
+01-10-2026,Human Resources,CC-401 (Talent Acquisition),Europe,9930.78,9930.78,0,0,0,0,-9930.78,0,oct
+01-10-2026,Human Resources,CC-402 (Employee Engagement),North America,21563.7,21563.7,0,0,0,0,-21563.7,0,oct
+01-10-2026,Finance & Legal,CC-501 (Accounting),Latin America,15435.66,15435.66,0,0,0,0,-15435.66,0,oct
+01-10-2026,Finance & Legal,CC-502 (Legal & Compliance),Latin America,11811.93,11811.93,0,0,0,0,-11811.93,0,oct
+01-11-2026,Sales & Marketing,CC-101 (Direct Sales),Latin America,32887.4,32887.4,161607.72,152295.59,-9312.13,0,119408.19,78.40554674,nov
+01-11-2026,Sales & Marketing,CC-102 (Digital Marketing),North America,42774.84,42774.84,10791.74,11351.48,559.74,0,-31423.36,-276.8217008,nov
+01-11-2026,Sales & Marketing,CC-103 (Events & PR),North America,15886.65,15886.65,0,0,0,0,-15886.65,0,nov
+01-11-2026,Engineering & IT,CC-201 (Core Software),North America,14956.1,14956.1,0,0,0,0,-14956.1,0,nov
+01-11-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Asia-Pacific,34616.18,34616.18,0,0,0,0,-34616.18,0,nov
+01-11-2026,Engineering & IT,CC-203 (IT Support),North America,10422.79,10422.79,0,0,0,0,-10422.79,0,nov
+01-11-2026,Operations,CC-301 (Supply Chain),North America,54272.22,54272.22,23471.33,20708.41,-2762.92,0,-33563.81,-162.0781605,nov
+01-11-2026,Operations,CC-302 (Customer Support),North America,16939.88,16939.88,0,0,0,0,-16939.88,0,nov
+01-11-2026,Operations,CC-303 (Facilities),Asia-Pacific,12283.08,12283.08,0,0,0,0,-12283.08,0,nov
+01-11-2026,Human Resources,CC-401 (Talent Acquisition),North America,15578.13,15578.13,0,0,0,0,-15578.13,0,nov
+01-11-2026,Human Resources,CC-402 (Employee Engagement),Latin America,19038.24,19038.24,0,0,0,0,-19038.24,0,nov
+01-11-2026,Finance & Legal,CC-501 (Accounting),North America,15228.71,15228.71,0,0,0,0,-15228.71,0,nov
+01-11-2026,Finance & Legal,CC-502 (Legal & Compliance),Latin America,17108.37,17108.37,0,0,0,0,-17108.37,0,nov
+01-12-2026,Sales & Marketing,CC-101 (Direct Sales),Latin America,36467.34,36467.34,99552.13,105724.2,6172.07,0,69256.86,65.50710244,dec
+01-12-2026,Sales & Marketing,CC-102 (Digital Marketing),Latin America,20662.78,20662.78,8786.63,9137.27,350.64,0,-11525.51,-126.1373474,dec
+01-12-2026,Sales & Marketing,CC-103 (Events & PR),Asia-Pacific,15822.55,15822.55,0,0,0,0,-15822.55,0,dec
+01-12-2026,Engineering & IT,CC-201 (Core Software),Asia-Pacific,16873.79,16873.79,0,0,0,0,-16873.79,0,dec
+01-12-2026,Engineering & IT,CC-202 (Infrastructure & Cloud),Asia-Pacific,67951.27,67951.27,0,0,0,0,-67951.27,0,dec
+01-12-2026,Engineering & IT,CC-203 (IT Support),North America,24417.86,24417.86,0,0,0,0,-24417.86,0,dec
+01-12-2026,Operations,CC-301 (Supply Chain),Latin America,35873.73,35873.73,11387.23,9747.62,-1639.61,0,-26126.11,-268.0255283,dec
+01-12-2026,Operations,CC-302 (Customer Support),Asia-Pacific,11416.64,11416.64,0,0,0,0,-11416.64,0,dec
+01-12-2026,Operations,CC-303 (Facilities),Asia-Pacific,11067.83,11067.83,0,0,0,0,-11067.83,0,dec
+01-12-2026,Human Resources,CC-401 (Talent Acquisition),North America,22673.13,22673.13,0,0,0,0,-22673.13,0,dec
+01-12-2026,Human Resources,CC-402 (Employee Engagement),Asia-Pacific,22217.03,22217.03,0,0,0,0,-22217.03,0,dec
+01-12-2026,Finance & Legal,CC-501 (Accounting),North America,11772.47,11772.47,0,0,0,0,-11772.47,0,dec
+01-12-2026,Finance & Legal,CC-502 (Legal & Compliance),Europe,19434.14,19434.14,0,0,0,0,-19434.14,0,dec
