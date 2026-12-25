@@ -119,15 +119,28 @@ Open "sql_queries.sql" in MySQL Workbench and execute the queries to perform fin
 
 📈 Key Analysis Areas
 
-Analysis| Purpose
-Revenue Analysis| Compare actual and budgeted revenue
-Expense Analysis| Evaluate actual and budgeted expenses
-Variance Analysis| Identify differences between actual and budgeted values
-Profit Analysis| Calculate overall financial performance
-Profit Margin| Measure profitability
-Monthly Trends| Understand financial performance over time
-Department Analysis| Compare financial performance across departments
+Analysis              |   Purpose
+----------------------------------------------------------------------------------
+Revenue Analysis      |   Compare actual and budgeted revenue
+Expense Analysis      |   Evaluate actual and budgeted expenses
+Variance Analysis     |   Identify differences between actual and budgeted values
+Profit Analysis       |   Calculate overall financial performance
+Profit Margin         |   Measure profitability
+Monthly Trends        |   Understand financial performance over time
+Department Analysis   |   Compare financial performance across departments
 
 🎓 Learning Outcomes
 
-- Practi
+- Practical experience with Python-based data cleaning.
+- Understanding of financial KPIs and variance analysis.
+- Hands-on experience with SQL aggregation and grouping.
+- Working with CSV datasets and relational databases.
+- Integrating Python and SQL in a data analysis workflow.
+
+👨‍💻 Author
+
+Sounik Chakravarthy
+
+GitHub: "@sounikchakravarthy-droid" (https://github.com/sounikchakravarthy-droid)
+
+---
